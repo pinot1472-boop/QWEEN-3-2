@@ -1,0 +1,9 @@
+# Versiones fijadas (FASE 5). ccxt 4.5.97 = la probada en este repo (adaptador
+# bingx con clientOrderId, stopLoss/takeProfit, positionSide y sandbox VST).
+ccxt==4.5.97
+requests==2.34.2
+python-dotenv==1.2.2
+flask==3.1.3
+waitress==3.0.2
+pydantic==2.12.5
+pydantic-settings==2.13.1
